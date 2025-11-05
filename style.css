@@ -1,0 +1,13 @@
+h1 {
+    color: rgb(4, 4, 4);
+}
+
+/* Selector de clase */
+.card {
+    border: 1px solid #161616;
+}
+
+/* Selector de ID */
+#tituloPrincipal {
+    font-size: 100px;
+}
